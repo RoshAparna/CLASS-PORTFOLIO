@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Roshni Aparna | RA Digital Portfolio</title>
+  <!-- Fonts: Headings = DM Serif Display, Subheads/UI/Body = Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header (no ribbon) -->
+  <header class="site-header container">
+    <a class="brand" href="index.html">RA Digital Portfolio</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="work.html">Work</a>
+      <a href="ai.html">AI in Construction</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero (white) -->
+  <section class="hero container">
+    <h1>Turning complex projects into clear plans,<br>and ideas into built realities.</h1>
+    <p class="quote">“Learning every day, building every week, leading every project.”</p>
+    <p class="lede">
+      Hi, I’m <strong>Roshni Aparna</strong>! I’m passionate about bringing order to complex projects and turning ideas into reality.
+      As a construction management graduate student, I balance technical skills with creativity, teamwork,
+      and a people-first approach to leadership.
+    </p>
+    <!-- no hero buttons by request -->
+  </section>
+
+ <!-- Featured Work (soft) -->
+<section class="section container section--soft">
+  <h2 class="section-title">Featured Work</h2>
+  <div class="grid cards">
+    <!-- Project 1 -->
+    <article class="card">
+      <img src="https://sse.tulane.edu/sites/default/files/styles/manual_crop/public/2023-11/cleanroom-resize.jpg?itok=n7CM0QxS" alt="LabSPEC Pilot Production Facility">
+      <div class="card-body">
+        <h3>LabSPEC Pilot Production Facility</h3>
+        <p>
+          Conceptual proposal for the LabSPEC Pilot Production Facility in CON 571, focused on semiconductor cleanroom and utility systems. Designed for 130 nm technology on 300 mm wafers, integrating scalability, sustainability, and CHIPS Act priorities.
+        </p>
+      </div>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="card">
+      <img src="https://imagescdn.homes.com/i2/8WGHS7eppXJmwMDiI0HgU8Rh6kkyg40zcF6uqW9IJKo/117/desert-meadows-elementary-school-laveen-az-primaryphoto.jpg?p=1" alt="Desert Meadow Preschool">
+      <div class="card-body">
+        <h3>Desert Meadow Preschool</h3>
+        <p>
+          Contributed to a LEED v4.1 Schools project, preparing the final scorecard, individual credit summary, and structured documentation.
+        </p>
+      </div>
+    </article>
+
+    <!-- Project 3 -->
+    <article class="card">
+      <img src="https://news.iac-intl.com/hs-fs/hubfs/IAC-Adelphi-Concrete-Foundation-Formwork-2020.PNG.jpg" alt="Highway Deep Foundation">
+      <div class="card-body">
+        <h3>Highway Deep Foundation</h3>
+        <p>
+          Team project on Highway Deep Foundations. This study covers pile and caisson foundations, including design, construction methods, and structural components. Evaluated materials, equipment needs, cost estimating, and safety considerations.
+        </p>
+      </div>
+    </article>
+  </div>
+
+  <!-- Portfolio button -->
+  <div style="margin-top: 2rem; text-align: center;">
+    <a href="work.html" class="btn">
+      See Portfolio &rarr;
+    </a>
+  </div>
+</section>
+
+
+
+ <!-- About preview (white) -->
+<section class="section container about home-about">
+  <div class="about-text">
+    <h2 class="section-title">Hello! It’s great to meet you</h2>
+    <p class="lede">
+      Roshni Aparna here: I tame messy projects like a neat freak with a hard hat—turning chaos into checklists and teams into momentum. 
+      I design calm systems for the built world, from 130-nm cleanroom concepts to closeout trackers that actually get used.  
+      My superpower blend: construction-management brain + people-first leadership + an AI sidekick for faster, clearer decisions.  
+      Weekly experiments, tidy templates, and delightfully nerdy documentation keep the work honest and the handovers smooth.  
+      <em>Learning every day, building every week, leading every project.</em>
+    </p>
+    <a class="btn" href="about.html">More About Me &rarr;</a>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Roshni Aparna · Learning every day, building every week, leading every project.</p>
+      <div class="social">
+        <a href="#">LinkedIn</a><a href="#">Instagram</a><a href="#">Medium</a>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

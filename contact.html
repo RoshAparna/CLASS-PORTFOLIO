@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Roshni Aparna</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header container">
+    <a class="brand" href="index.html">RA Digital Portfolio</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="work.html">Work</a>
+      <a href="ai.html">AI in Construction</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Contact (soft) -->
+  <section class="section container section--soft contact">
+    <h1 class="section-title">Contact Me</h1>
+    <p class="contact-lede">I’m open to collaboration, research, and guest workshops on AI in construction. Share the scope, timeline, and your goals.</p>
+
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks! I’ll be in touch.');">
+      <div class="row">
+        <label>Name<input type="text" required placeholder="Your name"></label>
+        <label>Email<input type="email" required placeholder="you@example.com"></label>
+      </div>
+      <label>Message<textarea rows="6" required placeholder="Tell me about your project or idea…"></textarea></label>
+      <button class="btn" type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Roshni Aparna</p>
+      <div class="social"><a href="#">LinkedIn</a><a href="#">Instagram</a><a href="#">Medium</a></div>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

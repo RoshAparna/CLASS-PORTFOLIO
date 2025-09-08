@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Roshni Aparna</title>
+
+  <!-- Fonts: Headings = DM Serif Display, Subheads/UI/Body = Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Page-specific tweaks -->
+  <style>
+    /* Intro band */
+    .about-hero.section--navy { padding: 3.5rem 0; }
+
+    /* Main area */
+    .about-layout {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    /* Bio: image floats so text wraps around it */
+    .bio-rich p{ margin: .7rem 0 0; }
+    .bio-photo {
+      float: left;
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 14px;
+      box-shadow: 0 6px 14px rgba(41,50,65,.18);
+      border: 4px solid #fff;
+      margin: .25rem 1rem .75rem 0;
+      background: #fff;
+    }
+    .dropcap:first-letter {
+      float: left;
+      font-family: 'DM Serif Display', serif;
+      font-size: 3rem;
+      line-height: .9;
+      padding-right: .35rem;
+      color: var(--brand-navy);
+    }
+
+    /* Elsewhere panel */
+    .elsewhere {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 16px;
+      padding: 1rem;
+    }
+    .elsewhere h3 {
+      margin: 0 0 .5rem;
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      color: var(--brand-navy);
+    }
+    .elsewhere ul { list-style: none; padding: 0; margin: 0; }
+    .elsewhere li {
+      display: flex; align-items: center; gap: .6rem;
+      padding: .5rem 0; border-bottom: 1px solid var(--panel-border);
+    }
+    .elsewhere li:last-child { border-bottom: 0; }
+    .elsewhere a { text-decoration: none; color: var(--brand-deep); }
+    .elsewhere a:hover { color: var(--brand-coral); }
+    .icon { width: 18px; height: 18px; display:inline-block }
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .about-layout { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px){
+      .bio-photo {
+        float: none;
+        width: 100%;
+        height: 240px;
+        margin: 0 0 .75rem 0;
+      }
+      .dropcap:first-letter { float: none; padding-right: 0; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header container">
+    <a class="brand" href="index.html">RA Digital Portfolio</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="work.html">Work</a>
+      <a href="ai.html">AI in Construction</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Intro band -->
+  <section class="section about-hero section--navy">
+    <div class="container">
+      <h1 class="section-title">Hello! It’s very nice to meet you.</h1>
+    </div>
+  </section>
+
+  <!-- Main content -->
+  <section class="section container">
+    <div class="about-layout">
+      <!-- Bio -->
+      <div class="bio">
+        <div class="bio-rich">
+          <!-- Your photo -->
+          <img
+  class="bio-photo"
+  src="https://i.ibb.co/SXZn9cCm/1738982233904.jpg"
+  alt="Roshni Aparna portrait"
+  loading="lazy"
+/>
+
+
+          <p class="dropcap">
+            I’m <strong>Roshni Aparna</strong>, and my story starts where drawings meet people. Years of Bharatanatyam (100+ stage performances) taught me rhythm, rigor, and how to hold a room—skills I carried to job sites as a Project Coordinator/Assistant Designer, moving RFIs, submittals, takeoffs, cost reviews, procurement, and vendor coordination along a steady beat.
+          </p>
+          <p>
+            At ASU, I stepped to the other side of the desk as a Graduate Teaching Assistant in Estimation and AI in Construction, helping students turn rough quantities into defensible numbers and introducing practical AI workflows with tools like Kreo and ALICE. I also serve as IFMA Phoenix Student Chapter President, where I plan events, grow membership, and make sure every meeting leaves with owners, dates, and next steps.
+          </p>
+          <p>
+            I build with both empathy and evidence: an eye for detail, clear communication, time management, and teamwork. My toolkit is hands-on—Revit, AutoCAD, Bluebeam, Procore, MS Project/365, Primavera—backed by certifications in LEED, Bluebeam, Procore, and Primavera.
+          </p>
+          <p>
+            Recent work I’m proud of includes a conceptual semiconductor pilot facility (ISO Class 3/4 cleanroom; 130-nm on 300-mm wafers) where I mapped high-purity utilities, redundancy, and safety into a coherent plan. And when the day quiets, I write for ParametricArchitecture.com, translating emerging tools into field-ready ideas.
+          </p>
+          <p>
+            In every setting—studio, classroom, or site—I aim to bring order, momentum, and a little grace to the work we share.
+          </p>
+        </div>
+      </div>
+
+      <!-- Elsewhere sidebar -->
+      <aside class="elsewhere">
+        <h3>Elsewhere</h3>
+        <ul>
+          <li>
+            <!-- LinkedIn icon -->
+            <svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.5 8h4V23h-4V8Zm7 0h3.8v2.05h.05c.53-1 1.84-2.05 3.79-2.05 4.05 0 4.8 2.67 4.8 6.15V23h-4v-6.7c0-1.6-.03-3.66-2.23-3.66-2.23 0-2.57 1.73-2.57 3.53V23h-3.84V8Z" fill="#3D5A80"/></svg>
+            <a href="https://www.linkedin.com/in/roshni-aparna" target="_blank" rel="noopener">LinkedIn</a>
+          </li>
+          <li>
+            <!-- Instagram icon -->
+            <svg class="icon" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="#3D5A80" stroke-width="2"/><circle cx="12" cy="12" r="4.5" stroke="#3D5A80" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5" fill="#3D5A80"/></svg>
+            <a href="https://www.instagram.com/roshniaparna/" target="_blank" rel="noopener">Instagram</a>
+          </li>
+          <li>
+            <!-- Email icon -->
+            <svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M3 5h18v14H3z" stroke="#3D5A80" stroke-width="2"/><path d="m3 6 9 7 9-7" stroke="#3D5A80" stroke-width="2"/></svg>
+            <a href="mailto:hello@roshniaparna.com">hello@roshniaparna.com</a>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Contact (soft background) -->
+  <section class="section container section--soft">
+    <h2 class="section-title">Contact Me</h2>
+    <p class="contact-lede">
+      I’m open to opportunities to work with 
+      Please include your scope, timeline, and goals.
+    </p>
+    <div style="margin-top:.75rem">
+      <a class="btn" href="mailto:raparna@asu.edu">Email: raparna@asu.edu</a>
+      <a class="btn btn-secondary" style="margin-left:.5rem" href="contact.html">Contact form</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Roshni Aparna · <a href="mailto:raparna@asu.edu" style="color:#cfe7ff;text-decoration:none">hello@roshniaparna.com</a></p>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/roshni-aparna" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/roshniaparna/" target="_blank" rel="noopener">Instagram</a>
+        <a href="#">Medium</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

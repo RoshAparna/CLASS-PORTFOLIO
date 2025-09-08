@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work | Roshni Aparna</title>
+
+  <!-- Fonts: Headings = DM Serif Display, Subheads/UI/Body = Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Shared site styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header container">
+    <a class="brand" href="index.html">RA Digital Portfolio</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="work.html" aria-current="page">Work</a>
+      <a href="ai.html">AI in Construction</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Light intro band -->
+  <section class="section section--soft work-hero">
+    <div class="container">
+      <h1 class="section-title">Work</h1>
+      <p class="lead">
+        A selection of projects that blend construction management, people-first leadership,
+        and practical AI. For a full view of my recent work, explore the cards below.
+      </p>
+    </div>
+  </section>
+
+  <!-- Dark gallery stage -->
+  <section class="work-stage">
+    <div class="container">
+      <div class="work-grid">
+
+        <!-- Card 1 -->
+        <article class="work-card">
+          <div class="work-frame">
+            <img src="https://sse.tulane.edu/sites/default/files/styles/manual_crop/public/2023-11/cleanroom-resize.jpg?itok=n7CM0QxS"
+                 alt="LabSPEC Pilot Production Facility, cleanroom concept" />
+          </div>
+          <div class="work-info">
+            <h3>LabSPEC Pilot Production Facility</h3>
+            <p class="work-sub">Semiconductor | Cleanroom utilities | Concept design</p>
+            <p class="work-desc">
+              Conceptual proposal for a pilot production facility (ISO Class 3/4; 130-nm on 300-mm wafers)
+              with high-purity utilities, redundancy, and safety aligned to CHIPS Act priorities.
+            </p>
+            <a class="chip" href="#" aria-label="See more about LabSPEC">See more &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="work-card">
+          <div class="work-frame">
+            <img src="https://imagescdn.homes.com/i2/8WGHS7eppXJmwMDiI0HgU8Rh6kkyg40zcF6uqW9IJKo/117/desert-meadows-elementary-school-laveen-az-primaryphoto.jpg?p=1"
+                 alt="Desert Meadow Preschool, LEED documentation" />
+          </div>
+          <div class="work-info">
+            <h3>Desert Meadow Preschool</h3>
+            <p class="work-sub">LEED v4.1 | Schools | Documentation</p>
+            <p class="work-desc">
+              Prepared the final scorecard, credit summaries, and structured evidence to streamline
+              review and submittals for a LEED Schools project.
+            </p>
+            <a class="chip" href="#" aria-label="See more about Desert Meadow Preschool">See more &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="work-card">
+          <div class="work-frame">
+            <img src="https://news.iac-intl.com/hs-fs/hubfs/IAC-Adelphi-Concrete-Foundation-Formwork-2020.PNG.jpg"
+                 alt="Highway Deep Foundation study" />
+          </div>
+          <div class="work-info">
+            <h3>Highway Deep Foundation</h3>
+            <p class="work-sub">Team study | Piles & caissons | Safety & cost</p>
+            <p class="work-desc">
+              Evaluated design, construction methods, equipment needs, cost estimating, and safety for
+              deep foundation scenarios on highway projects.
+            </p>
+            <a class="chip" href="#" aria-label="See more about Highway Deep Foundation">See more &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Card 4 (placeholder—replace image/text anytime) -->
+        <article class="work-card">
+          <div class="work-frame">
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1400&auto=format&fit=crop"
+                 alt="Schedule look-ahead and risk prompts" />
+          </div>
+          <div class="work-info">
+            <h3>Risk-Aware Schedule Playbook</h3>
+            <p class="work-sub">Look-ahead | Procurement | What-if analysis</p>
+            <p class="work-desc">
+              Prompts and templates for long-lead items, commissioning paths, and site logistics that help
+              teams make faster, clearer decisions.
+            </p>
+            <a class="chip" href="#" aria-label="See more about Schedule Playbook">See more &rarr;</a>
+          </div>
+        </article>
+
+        
+
+  <!-- Contact band (clean) -->
+<section class="section section--soft contact-band">
+  <div class="container contact-inner">
+    <div class="contact-copy">
+      <h2 class="section-title">Contact Me</h2>
+      <p class="contact-lede">
+        I’m currently taking on collaborations, research, and guest workshops on AI in construction.
+        Tell me your scope, timeline, and goals.
+      </p>
+    </div>
+    <div class="contact-cta">
+      <a class="btn" href="contact.html" aria-label="Start a conversation">Start a conversation &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer (minimal & tidy) -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <p class="copyright">
+      © <span id="year"></span> Roshni Aparna
+    </p>
+    <nav class="footer-social" aria-label="Social links">
+      <a href="https://www.linkedin.com/in/roshni-aparna" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/roshniaparna/" target="_blank" rel="noopener">Instagram</a>
+      <a href="#" target="_blank" rel="noopener">Medium</a>
+    </nav>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
